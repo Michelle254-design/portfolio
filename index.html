@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -59,12 +58,42 @@
       gap: 20px;
     }
 
-    .logo {
-      font-size: 1.15rem;
-      font-weight: 800;
-    }
+   .logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+}
 
-    .logo span { color: var(--purple); }
+.logo-mark {
+    font-family: Georgia, serif;
+    font-size: 2.5rem;
+    font-weight: 900;
+    font-style: italic;
+    color: #b78aff;
+    transform: skewX(-12deg);
+    text-shadow: 0 0 15px #a78bfa70;
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1;
+}
+
+.logo-name {
+    color: #b78aff;
+    font-size: 1.15rem;
+    font-weight: 800;
+}
+
+.logo-role {
+    color: #b78aff;
+    font-size: 0.55rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-top: 3px;
+}
 
     .nav-links {
       display: flex;
@@ -73,23 +102,20 @@
       font-size: .92rem;
       color: var(--muted);
     }
-
     .nav-links a:hover { color: var(--purple); }
-
     .hero {
       padding: 95px 0 80px;
       background:
         radial-gradient(ellipse at 15% 15%, #312e8140, transparent 45%),
         radial-gradient(ellipse at 85% 45%, #7e22ce25, transparent 45%);
     }
-
-    .hero-content {
-      display: grid;
-      grid-template-columns: 1fr 260px;
-      align-items: center;
-      gap: 55px;
-    }
-
+  .hero-content {
+  display: block;
+  max-width: 950px;
+  margin: auto;
+  text-align: center;
+  padding: 30px 0;
+}
     .eyebrow {
       color: var(--purple);
       text-transform: uppercase;
@@ -110,16 +136,32 @@
       max-width: 650px;
     }
 
-    .hero-image {
-      width: 230px;
-      height: 280px;
-      object-fit: cover;
-      object-position: center;
-      border-radius: 25px;
-      border: 2px solid #a78bfa80;
-      box-shadow: 0 20px 60px #0008;
-      justify-self: center;
-    }
+    .marquee {
+  overflow: hidden;
+  white-space: nowrap;
+  background: #171326;
+  border-top: 1px solid #a78bfa55;
+  border-bottom: 1px solid #a78bfa55;
+  padding: 18px 0;
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee 25s linear infinite;
+}
+
+.marquee-track span {
+  color: #c4b5fd;
+  font-weight: bold;
+  letter-spacing: 3px;
+  padding-right: 50px;
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
 
     .buttons {
       display: flex;
@@ -277,8 +319,13 @@
 <body>
 
   <nav>
-    <div class="container nav-inner">
-      <a href="#home" class="logo">MICHELLE<span>.</span></a>
+    <a href="#home" class="logo" aria-label="Michelle, Software Developer">
+    <span class="logo-mark">M</span>
+    <span class="logo-text">
+        <span class="logo-name">MICHELLE</span>
+        <span class="logo-role">SOFTWARE DEVELOPER</span>
+    </span>
+</a>
       <div class="nav-links">
         <a href="#home">Home</a>
         <a href="#about">About</a>
@@ -289,31 +336,36 @@
     </div>
   </nav>
 
-  <header class="hero" id="home">
-    <div class="container hero-content">
-      <div>
-        <span class="eyebrow">My Portfolio</span>
-        <h1>MICHELLE<br>Mwikali.</h1>
-        <p>
-          Passionate about creating useful digital experiences through
-          web design and software development. I enjoy solving problems
-          and building practical, user-friendly web applications.
-        </p>
-        <div class="buttons">
-          <a class="btn primary" href="Michelle-Mwikali-CV.pdf" download>
-    Download CV
-</a>
-          <a class="btn" href="#contact">Contact Me</a>
-        </div>
-      </div>
+  
+<header class="hero" id="home">
+  <div class="container hero-content">
 
-      <img
-        src="shee.jpg"
-        alt="Michelle Mwikali"
-        class="hero-image"
-      >
+    <span class="eyebrow">WELCOME TO MY DIGITAL SPACE</span>
+
+    <p>
+      I design and build modern digital experiences,
+      transforming creative ideas into practical
+      and user-friendly solutions.
+    </p>
+
+    <div class="buttons" style="justify-content:center;">
+      <a class="btn primary" href="Michelle-Mwikali-CV.pdf" download>
+        Download CV
+      </a>
+
+      <a class="btn" href="#projects">Explore My Work</a>
     </div>
-  </header>
+
+  </div>
+</header>
+
+<div class="marquee">
+  <div class="marquee-track">
+    <span>✦ SOFTWARE DEVELOPER ✦ WEB DESIGNER ✦ CREATIVE THINKER ✦ BUILDING DIGITAL EXPERIENCES ✦</span>
+    <span>✦ SOFTWARE DEVELOPER ✦ WEB DESIGNER ✦ CREATIVE THINKER ✦ BUILDING DIGITAL EXPERIENCES ✦</span>
+  </div>
+</div>
+
 
   <main>
     <section id="about">
