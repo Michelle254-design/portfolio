@@ -313,6 +313,83 @@
 
       h1 { letter-spacing: -1px; }
     }
+
+.social-section {
+    margin-top: 45px;
+    text-align: left;
+}
+
+.social-section h3 {
+    color: #b78aff;
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+.social-links {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 18px;
+}
+
+.social-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    border: 1px solid #6d4ba8;
+    border-radius: 14px;
+    background: rgba(167, 139, 250, 0.06);
+    color: white;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.social-card:hover {
+    transform: translateY(-5px);
+    border-color: #b78aff;
+    background: rgba(167, 139, 250, 0.13);
+}
+
+.social-card > i:first-child {
+    font-size: 2rem;
+    color: #b78aff;
+}
+
+.social-card h4 {
+    margin: 0 0 5px;
+}
+
+.social-card p {
+    margin: 0;
+    color: #aaa;
+    font-size: 0.8rem;
+}
+
+.social-card > i:last-child {
+    margin-left: auto;
+    font-size: 0.85rem;
+    color: #b78aff;
+}
+
+.social-icon {
+    width: 55px;
+    height: 55px;
+    min-width: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 14px;
+    font-size: 2rem;
+}
+
+
+
+.linkedin-icon {
+    background: #0A66C2;
+    color: #ffffff;
+}
+
   </style>
 </head>
 
@@ -456,6 +533,7 @@
   </div>
 </section>
 
+
         </div>
       </div>
     </section>
@@ -471,7 +549,7 @@
           </p>
           <!-- Replace the example address with your real email. -->
           <a class="btn primary"
-             href="mailto:michellemwikalimusembi@example.com">
+             href="mailto:michellemwikalimusembi@gmail.com">
             Email Me
           </a>
           <a href="https://wa.me/254792316902"
@@ -481,6 +559,27 @@
 </a>
         </div>
       </div>
+
+
+<div class="social-section">
+    <h3>ALSO FIND ME ON</h3>
+ <div class="social-links">
+        <a href="https://www.linkedin.com/in/michelle-mwikali-3060a5388"
+           target="_blank" class="social-card">
+            <span class="social-icon linkedin-icon">
+                <i class="fab fa-linkedin-in"></i>
+            </span>
+            <div>
+                <h4>LinkedIn</h4>
+                <p>Connect with me professionally</p>
+            </div>
+            <i class="fas fa-arrow-up-right-from-square"></i>
+        </a>
+
+    </div>
+</div>
+
+
     </section>
   </main>
 
